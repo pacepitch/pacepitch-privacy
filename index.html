@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>PacePitch — Privacy Policy / Политика конфиденциальности</title>
+  <style>
+    :root {
+      --bg: #F3F4F6;
+      --surface: #FFFFFF;
+      --on-bg: #111827;
+      --on-var: #6B7280;
+      --outline-var: #E5E7EB;
+      --accent: #475569;
+      --shadow: 0 1px 3px rgba(17, 24, 39, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1012;
+        --surface: #191B1E;
+        --on-bg: #F5F5F5;
+        --on-var: #9CA3AF;
+        --outline-var: #2A2D31;
+        --accent: #94A3B8;
+        --shadow: 0 2px 8px rgba(0, 0, 0, 0.40);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--on-bg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 16px 56px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--on-bg);
+      font-weight: 600;
+      font-size: 17px;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: #191B1E;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--outline-var);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--on-var);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 150ms ease, color 150ms ease;
+    }
+
+    .lang-btn.active {
+      background: var(--on-bg);
+      color: var(--surface);
+    }
+
+    h1 {
+      font-size: 26px;
+      line-height: 1.25;
+      margin: 0 0 6px;
+      font-weight: 650;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--on-var);
+      margin: 0 0 22px;
+    }
+
+    .card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0 0 8px;
+      color: var(--on-bg);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--on-var);
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--on-var);
+    }
+
+    .card li + li {
+      margin-top: 6px;
+    }
+
+    .card strong {
+      color: var(--on-bg);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 500;
+    }
+
+    a:hover {
+      opacity: 0.85;
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--outline-var);
+      font-size: 13px;
+      color: var(--on-var);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    [data-lang="en"] {
+      display: none;
+    }
+
+    html[lang="en"] [data-lang="ru"] {
+      display: none;
+    }
+
+    html[lang="en"] [data-lang="en"] {
+      display: block;
+    }
+
+    html[lang="en"] span[data-lang="en"],
+    html[lang="en"] a[data-lang="en"] {
+      display: inline;
+    }
+
+    span[data-lang="ru"],
+    a[data-lang="ru"] {
+      display: inline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 108 108">
+            <g transform="rotate(-9 54 54)">
+              <path fill="#FFFFFF" d="M42.00,68.80 h6.40 v9.70 l-3.20,-3.10 l-3.20,3.10 z"/>
+              <path fill="#FFFFFF" fill-rule="evenodd" d="M38.20,29.00 h31.60 a5.20,5.20 0 0,1 5.20,5.20 v30.60 a5.20,5.20 0 0,1 -5.20,5.20 h-31.60 a5.20,5.20 0 0,1 -5.20,-5.20 v-30.60 a5.20,5.20 0 0,1 5.20,-5.20 z M38.60,29.00 h2.00 v41.00 h-2.00 z M45.00,36.00 h2.40 a0.60,0.60 0 0,1 0.60,0.60 v2.40 a0.60,0.60 0 0,1 -0.60,0.60 h-2.40 a0.60,0.60 0 0,1 -0.60,-0.60 v-2.40 a0.60,0.60 0 0,1 0.60,-0.60 z M50.40,36.00 h2.40 a0.60,0.60 0 0,1 0.60,0.60 v2.40 a0.60,0.60 0 0,1 -0.60,0.60 h-2.40 a0.60,0.60 0 0,1 -0.60,-0.60 v-2.40 a0.60,0.60 0 0,1 0.60,-0.60 z M45.00,41.40 h2.40 a0.60,0.60 0 0,1 0.60,0.60 v2.40 a0.60,0.60 0 0,1 -0.60,0.60 h-2.40 a0.60,0.60 0 0,1 -0.60,-0.60 v-2.40 a0.60,0.60 0 0,1 0.60,-0.60 z M50.40,41.40 h2.40 a0.60,0.60 0 0,1 0.60,0.60 v2.40 a0.60,0.60 0 0,1 -0.60,0.60 h-2.40 a0.60,0.60 0 0,1 -0.60,-0.60 v-2.40 a0.60,0.60 0 0,1 0.60,-0.60 z M58.40,36.60 h9.70 a1.40,1.40 0 0,1 1.40,1.40 v0.00 a1.40,1.40 0 0,1 -1.40,1.40 h-9.70 a1.40,1.40 0 0,1 -1.40,-1.40 v0.00 a1.40,1.40 0 0,1 1.40,-1.40 z M58.40,41.80 h6.20 a1.40,1.40 0 0,1 1.40,1.40 v0.00 a1.40,1.40 0 0,1 -1.40,1.40 h-6.20 a1.40,1.40 0 0,1 -1.40,-1.40 v0.00 a1.40,1.40 0 0,1 1.40,-1.40 z M45.90,51.00 h22.10 a1.50,1.50 0 0,1 1.50,1.50 v0.00 a1.50,1.50 0 0,1 -1.50,1.50 h-22.10 a1.50,1.50 0 0,1 -1.50,-1.50 v0.00 a1.50,1.50 0 0,1 1.50,-1.50 z M45.90,57.50 h15.60 a1.50,1.50 0 0,1 1.50,1.50 v0.00 a1.50,1.50 0 0,1 -1.50,1.50 h-15.60 a1.50,1.50 0 0,1 -1.50,-1.50 v0.00 a1.50,1.50 0 0,1 1.50,-1.50 z M51.50,65.60 h19.60 a1.10,1.10 0 0,1 1.10,1.10 v0.20 a1.10,1.10 0 0,1 -1.10,1.10 h-19.60 a1.10,1.10 0 0,1 -1.10,-1.10 v-0.20 a1.10,1.10 0 0,1 1.10,-1.10 z"/>
+            </g>
+          </svg>
+        </div>
+        <span>PacePitch</span>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-ru" class="lang-btn active" type="button">RU</button>
+        <button id="btn-en" class="lang-btn" type="button">EN</button>
+      </div>
+    </header>
+
+    <!-- Русская версия -->
+    <section data-lang="ru">
+      <h1>Политика конфиденциальности</h1>
+      <p class="meta">Дата вступления в силу: 1 января 2027 г.</p>
+
+      <article class="card">
+        <h2>Какие данные хранятся</h2>
+        <p>
+          В PacePitch нет аккаунтов, рекламы, встроенных платежей и аналитики.
+          Песни, настройки, фото исполнителей и резервные копии хранятся
+          локально на устройстве. При включённом автобэкапе Android копии обслуживаются
+          системой без доступа разработчика.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Разрешения приложения</h2>
+        <ul>
+          <li>
+            <strong>Микрофон (<code>RECORD_AUDIO</code>)</strong> — только во время
+            работы тюнера для локального определения высоты звука; аудио не сохраняется
+            и никуда не отправляется.
+          </li>
+          <li>
+            <strong>Интернет (<code>INTERNET</code>)</strong> — только для фото
+            исполнителей (Deezer / iTunes, отключается в настройках) и ручного импорта
+            песни по ссылке: запрос отправляется напрямую на выбранный вами сайт без
+            серверов разработчика.
+          </li>
+          <li>
+            <strong>Вибрация (<code>VIBRATE</code>)</strong> — тактильный отклик
+            метронома, тюнера и интерфейса.
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Передача данных третьим лицам</h2>
+        <p>
+          Сетевые запросы при поиске фото и ручном импорте песен обрабатываются по политикам
+          <a href="https://www.deezer.com/legal/personal-datas" target="_blank" rel="noopener noreferrer">Deezer</a>
+          и
+          <a href="https://www.apple.com/privacy/" target="_blank" rel="noopener noreferrer">Apple</a>.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Удаление данных</h2>
+        <p>
+          Удалить отдельные песни, кэш фото или всю библиотеку можно в разделе
+          <strong>Настройки → Данные</strong>. Удаление приложения очищает его локальное хранилище.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Пользовательский контент и авторские права</h2>
+        <p>
+          PacePitch не содержит и не распространяет чужие тексты песен или разборы.
+          Добавляйте и импортируйте только те материалы, на использование которых у вас
+          есть право или которые разрешены для личного некоммерческого использования.
+          Ответственность за сохраняемый контент несёт пользователь.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Конфиденциальность детей</h2>
+        <p>
+          PacePitch не собирает персональные данные детей младше 13 лет.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Изменения в политике</h2>
+        <p>
+          При изменении функциональности новая версия политики публикуется на этой странице
+          с обновлённой датой вступления в силу.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Связаться с разработчиком</h2>
+        <p>
+          По вопросам конфиденциальности пишите на
+          <a href="mailto:Pacepitch.help@gmail.com">Pacepitch.help@gmail.com</a>.
+        </p>
+      </article>
+    </section>
+
+    <!-- English version -->
+    <section data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: January 1, 2027</p>
+
+      <article class="card">
+        <h2>Data stored on your device</h2>
+        <p>
+          PacePitch has no accounts, ads, in-app purchases, or analytics SDKs.
+          Songs, settings, artist photos, and backups are stored locally
+          on your device. If Android Auto Backup is enabled, backups are managed by
+          your OS without developer access.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>App permissions</h2>
+        <ul>
+          <li>
+            <strong>Microphone (<code>RECORD_AUDIO</code>)</strong> — used only while
+            the tuner is open to detect pitch locally; audio is never saved or transmitted.
+          </li>
+          <li>
+            <strong>Internet (<code>INTERNET</code>)</strong> — used only for artist
+            photos (Deezer / iTunes, can be disabled in Settings) and optional song
+            import by link: requests go directly to the site you shared with no
+            developer servers involved.
+          </li>
+          <li>
+            <strong>Vibration (<code>VIBRATE</code>)</strong> — haptic feedback for
+            metronome, tuner, and UI.
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Third-party services</h2>
+        <p>
+          Network requests for artist photos and manual song imports are processed under the policies of
+          <a href="https://www.deezer.com/legal/personal-datas" target="_blank" rel="noopener noreferrer">Deezer</a>
+          and
+          <a href="https://www.apple.com/privacy/" target="_blank" rel="noopener noreferrer">Apple</a>.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Data deletion</h2>
+        <p>
+          You can delete individual songs, clear the artist photo cache, or remove the
+          entire library in <strong>Settings → Data</strong>. Uninstalling the app
+          removes all local data.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>User content &amp; copyright</h2>
+        <p>
+          PacePitch does not include or distribute copyrighted lyrics or chord sheets.
+          Only add or import materials you have the right to use or that are permitted
+          for personal, non-commercial practice. You are responsible for the content
+          you store in the app.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Children's privacy</h2>
+        <p>
+          PacePitch does not knowingly collect personal information from children under 13.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Changes to this policy</h2>
+        <p>
+          If app functionality changes, an updated version of this policy will be published
+          on this page with a new effective date.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Contact developer</h2>
+        <p>
+          If you have any questions about this privacy policy, contact
+          <a href="mailto:Pacepitch.help@gmail.com">Pacepitch.help@gmail.com</a>.
+        </p>
+      </article>
+    </section>
+
+    <footer>
+      <span>© 2027 PacePitch</span>
+      <a href="mailto:Pacepitch.help@gmail.com">Pacepitch.help@gmail.com</a>
+    </footer>
+  </main>
+
+  <script>
+    const html = document.documentElement;
+    const btnRu = document.getElementById('btn-ru');
+    const btnEn = document.getElementById('btn-en');
+
+    function setLang(lang) {
+      html.lang = lang;
+      btnRu.classList.toggle('active', lang === 'ru');
+      btnEn.classList.toggle('active', lang === 'en');
+    }
+
+    btnRu.addEventListener('click', () => setLang('ru'));
+    btnEn.addEventListener('click', () => setLang('en'));
+
+    // Автоматически выбираем язык по браузеру (русский для ru-*, иначе английский).
+    const browserLang = (navigator.language || '').toLowerCase();
+    setLang(browserLang.startsWith('ru') ? 'ru' : 'en');
+  </script>
+</body>
+</html>
